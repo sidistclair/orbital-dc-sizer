@@ -4,7 +4,7 @@ A Python project that performs various calculations needed for planning an orbit
 
 ## Why
 
-I did some research on orbital data centres back in 2025 during my remote internship with Madari Space, and I wanted to turn that research into numbers. This is a side project that I wanted to try because of my interest in space.
+I did some research on orbital data centres back in 2025, and I wanted to turn that research into numbers. This is a side project that I wanted to try because of my interest in space.
 
 ## How to run
 
